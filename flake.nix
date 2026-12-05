@@ -93,15 +93,17 @@
                 description = "The bravo skill package to install.";
               };
 
-              targetDir = lib.mkOption {
-                type = lib.types.str;
-                default = ".claude/skills/bravo";
-                description = "Path relative to $HOME where the skill will be linked.";
+              targetDirs = lib.mkOption {
+                type = lib.types.listOf lib.types.str;
+                default = [ ".claude/skills/bravo" ];
+                description = "Paths relative to $HOME where the skill will be linked.";
               };
             };
 
             config = lib.mkIf cfg.enable {
-              home.file.${cfg.targetDir}.source = cfg.package;
+              home.file = lib.genAttrs cfg.targetDirs (_: {
+                source = cfg.package;
+              });
             };
           };
         default = bravo;

@@ -24,7 +24,8 @@ It works for feature screenplays, episodic series, novels, short stories and gam
   Add `bravo.url = "github:LuckyToShine/bravo";` to your flake inputs, import `inputs.bravo.homeManagerModules.default`, and enable it:
   ```nix
   programs.bravo.enable = true;
-  # Optional: programs.bravo.targetDir = ".claude/skills/bravo";
+  # Optional (defaults to [ ".claude/skills/bravo" ]):
+  # programs.bravo.targetDirs = [ ".claude/skills/bravo" ".gemini/config/skills/bravo" ];
   ```
 - Invoke it with `/bravo` or `@bravo`, or just ask for help breaking a story.
 
