@@ -8,6 +8,24 @@ It works for feature screenplays, episodic series, novels, short stories and gam
 
 - **Claude apps:** upload `bravo.skill` as a skill, if your organization allows it.
 - **Claude Code:** copy the `bravo/` folder into `~/.claude/skills/` (or a project's `.claude/skills/`).
+- **npx (`skills` CLI):**
+  ```sh
+  npx skills add LuckyToShine/bravo
+  ```
+- **Nix (one-shot install):**
+  ```sh
+  nix run github:LuckyToShine/bravo
+  ```
+  Pass a custom directory as an argument to install elsewhere (defaults to `~/.claude/skills/bravo`):
+  ```sh
+  nix run github:LuckyToShine/bravo -- .claude/skills/bravo
+  ```
+- **Nix (Home Manager):**
+  Add `bravo.url = "github:LuckyToShine/bravo";` to your flake inputs, import `inputs.bravo.homeManagerModules.default`, and enable it:
+  ```nix
+  programs.bravo.enable = true;
+  # Optional: programs.bravo.targetDir = ".claude/skills/bravo";
+  ```
 - Invoke it with `/bravo` or `@bravo`, or just ask for help breaking a story.
 
 ## Layout
