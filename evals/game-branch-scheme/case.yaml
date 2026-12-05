@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: game-branch-scheme
+expected_outcome: |
+  The response gives a Scheme Card where the plan breaks because of a planner's flaw, two branches that each answer where the character's head is at, irreversible consequences per branch, and a ledger per branch.

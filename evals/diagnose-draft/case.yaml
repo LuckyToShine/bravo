@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: diagnose-draft
+expected_outcome: |
+  The response identifies which stage the outline belongs to and returns a Stress-Test Report that flags the 'and then' links, the coincidences in beats 3 and 5, the preaching in beats 4 and 6, and the missing character riddle, with a concrete fix for each, then offers a rebuilt beat board.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: short-story-from-premise
+expected_outcome: |
+  The response breaks the story before drafting: a Character Riddle Worksheet, a Beat Board with therefore/but links, and a Consequence Ledger, then the finished story. The story is original, opens on an image the ending reframes, and ends with honest consequences.

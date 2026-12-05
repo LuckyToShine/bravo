@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: pilot-cold-open
+expected_outcome: |
+  The response delivers a pilot beat board with a pacing mode, a ledger that logs the cold open as an open debt, and a screenplay-format cold open that is visual, mostly silent and unexplained, using at least one visual grammar tool.
