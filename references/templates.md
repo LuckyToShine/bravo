@@ -37,7 +37,8 @@ State the pacing mode first: `Mode: Pressure Cooker` or `Mode: Slow Burn`.
 
 - `Link` is "therefore" or "but" connecting this beat to the one before. Never "and then".
 - `Ledger` lists the entry IDs created or paid in this beat.
-- In Slow Burn mode, add the compromise level (C1, C2, C3) in Notes.
+- In Slow Burn mode, add the compromise level (C0, C1, C2, C3) in Notes.
+- For branching or game narratives, number shared trunk beats normally (`1`, `2`, `3`) and suffix split beats by branch (`4A`, `5A` and `4B`, `5B`).
 
 ## Consequence Ledger (Stage 2 and 3)
 
@@ -47,7 +48,9 @@ State the pacing mode first: `Mode: Pressure Cooker` or `Mode: Slow Burn`.
 | L1 | 1 | Cold open image | audience | 14, reframed as ... | open |
 ```
 
-Status is `open`, `paid`, or `absence: [reason]`.
+- Status is `open`, `paid`, or `absence: [reason]`.
+- During early Stage 2 exploration, `Comes back` may temporarily say `TBD`, provided a concrete payoff beat is locked before Stage 3 finishes.
+- For branching narratives, either suffix branch-specific debts (`L3A`, `L3B`) while carrying trunk debts (`L1`, `L2`) into every branch, or provide one ledger table per branch.
 
 ## Scheme Card (Stage 2, when anyone makes a plan)
 

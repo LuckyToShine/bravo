@@ -11,6 +11,7 @@ For each named supporting character, fill in one row of the Cast Table in `templ
 - **Self-delusion:** the story they tell themselves about why they do it.
 - **Private life:** one concrete detail about their life when the protagonist isn't around (a routine, a hobby, a person they protect).
 - **Leverage:** what they have over the protagonist, or the protagonist has over them.
+- **Color:** a signature color or palette and how it shifts if they change.
 
 One line per column is enough. The point is that they act from their own logic.
 
@@ -31,3 +32,10 @@ Functional roles (the cop who arrives, the clerk who sells the item) can stay th
 - They see the protagonist from their own angle, which may be more accurate than the protagonist's view of themselves.
 - They get at least one scene where the camera (or the narration) stays with them after the protagonist leaves.
 - Antagonists follow the same rules. Give them a code they never break, and let it cost them.
+
+## Moral Foils and Shared Delusions
+
+Two supporting roles break stories more often than any others: the honest person in the protagonist's way, and the partner who goes along for the ride.
+
+- **Keep truth-tellers from reading as scolds:** When an audience enjoys watching a competent protagonist work, a spouse, colleague, or investigator who objects can feel like a drag on the plot. Give the honest character sharp observation, dry humor, competence of their own, and at least one messy compromise so they earn their suspicions through action instead of lectures.
+- **Build shared delusions for partners:** Two people can talk each other across lines neither would cross alone. Give each partner a different wound that the bad plan soothes. When one hesitates, let the other supply the excuse so complicity becomes the bond between them.

@@ -13,7 +13,7 @@ Gilligan's teasers are a signature: an image that makes no sense yet, paid off e
 
 ## Rules
 
-- Log every cold open on the Consequence Ledger as an open debt with a planned payoff beat.
+- Log every cold open on the Consequence Ledger as an open debt. You may mark its return as `TBD` while roughing out Stage 2, as long as you lock a concrete payoff beat before finishing Stage 3.
 - The payoff must change the meaning of the image, not just explain it.
 - Plant the payoff honestly. Everything in the cold open must still be true when the audience finally understands it.
 - A cold open should work as a short scene on its own: specific, visual, and strange.

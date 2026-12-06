@@ -25,6 +25,7 @@ Use it for character studies, moral slides, workplace or family stories, and arc
 
 Label each beat with the size of the compromise:
 
+- **C0:** baseline routine before any rule bends (optional setup beats).
 - **C1:** a small bend of the rules that hurts no one yet.
 - **C2:** a choice that hurts someone or would if discovered.
 - **C3:** a line the character once said they would never cross.

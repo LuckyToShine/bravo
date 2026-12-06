@@ -23,6 +23,10 @@ The Breaking Bad writers' room is known for putting its protagonist into situati
 5. **Pick the costly one.** Of the survivors, choose the escape that costs the character the most: a relationship, a piece of their self-image, a line they swore they wouldn't cross. Write that cost on the Consequence Ledger.
 6. **Plant backward.** If the escape uses something the audience hasn't seen clearly, go back and plant it earlier in a way that looks innocent at the time.
 
+## Mining Locked Material ("Every Part of the Buffalo")
+
+When you are continuing an episodic series, a multi-part novel, or a draft whose early pages are already locked, you cannot rewrite act one to plant a new prop. Instead, read back through the finished material and list every unused detail: a throwaway name in dialogue, a half-explained scar, a tool left in a drawer, a minor clerk with two lines. Solve the new corner by promoting one of those leftover details into the escape or the complication. Callbacks built from spare parts make an improvised story feel planned from page one.
+
 ## If You Can't Find an Escape
 
 - Loosen the corner one notch and run the drill again.

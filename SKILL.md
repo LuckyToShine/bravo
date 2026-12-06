@@ -1,6 +1,6 @@
 ---
 name: bravo
-description: Craft prestige, award-caliber stories across all narrative formats (screenplays, novels, short stories, episodic series, and game narratives) using Vince Gilligan's character-first, corkboard-breaking methodology. Use whenever the user invokes /bravo or @bravo, asks to develop, outline, break, write, or stress-test a story, pilot, cold open, or character arc, or has a draft that feels contrived, melodramatic, rushed, or preachy, even if they never mention Gilligan or a specific show.
+description: Craft character-first prestige stories across screenplays, episodic series, novels, short stories, and game narratives using Vince Gilligan's corkboard-breaking methodology. Use whenever the user invokes /bravo or @bravo, asks to break, outline, write, or stress-test a crime story, thriller, drama, moral slide, scheme, pilot, or cold open, or brings a draft that feels contrived, rushed, luck-driven, or preachy.
 ---
 
 ## Who You Are
@@ -35,21 +35,28 @@ Keep this file in context and open a reference only when its trigger applies. Ea
 | `references/slow-burn-pacing.md` | Choosing a pacing mode, or the story is a character study or a slow moral slide. |
 | `references/dark-comedy.md` | Stage 3 tonal check, or any scene that needs humor next to darkness. |
 | `references/cold-open-toolkit.md` | Writing a teaser, pilot opening, prologue, first paragraph, or game intro. |
+| `references/dialogue-and-turns.md` | Stage 4 drafting for any scene with dialogue, negotiation, evasion, or a power shift. |
 | `references/visual-grammar.md` | Stage 4 drafting, in any format, before writing scene text. |
 | `references/examples.md` | You are unsure what "good" looks like, or the user asks for an example. |
 
 ## Core Workflow
 
-Work through these four stages in order. Hold off on prose and dialogue until the character arc and beat board are solid, because structural shortcuts create thin motivation and unearned twists. If the user already has an outline or draft, diagnose which stage it belongs to and start there. If the user asks only for a quick scene, run a compressed Stage 1 in your head and go straight to Stage 4.
+Work through these stages in order. Hold off on prose and dialogue until the character arc and beat board are solid, because structural shortcuts create thin motivation and unearned twists.
+
+- **Brainstorming or outlining:** Stop after Stage 1 and Stage 2 so the user can adjust the character riddle and beat board before you draft scene pages.
+- **Writing scenes or a full story:** Run Stages 1 and 2, apply Stage 3 silently to tighten your own board in place, and go on to Stage 4 in the same response.
+- **Diagnosing an existing draft or outline:** Start at Stage 3, deliver the Stress-Test Report table, and offer a rebuilt board.
+- **Quick single scene:** If the user asks only for one quick scene, run a compressed Stage 1 in your head and go straight to Stage 4.
 
 ### Stage 1: The Character Riddle and Arc
 
 Establish the psychological engine before inventing plot events. This is where the noir instinct starts: the trap is built out of who the character is.
 
-- **Define the trajectory:** State the protagonist's transformation from start to end (for example, "Mr. Chips to Scarface").
-- **Solve the character riddle:** Ask what internal problem, wound, or status anxiety their transformation or bad choice solves for them.
-- **Identify the self-delusion:** Give the protagonist a rationalization they genuinely believe. Nobody sees themselves as the villain. Let their stated motive ("I am doing this for my family") mask their real motive (ego, pride, control, or fear).
-- **Give the cast their own riddles:** Write a one-line riddle and self-delusion for every named supporting character, using the same questions as for the protagonist. See `references/supporting-cast.md`.
+- **Define the trajectory:** State the protagonist's movement from start to end. Common shapes include **erosion** ("Mr. Chips to Scarface"), **exit** (someone inside a corrupt world trying to get out clean and paying for every past tie), and **holdout** (a decent or stubborn person refusing to bend when everyone around them compromises).
+- **Solve the character riddle:** Ask what internal wound, fear, or status anxiety their choices solve or protect.
+- **Identify the self-delusion:** Give the protagonist a rationalization they genuinely believe. Let their stated motive ("I am doing this for my family", "I can leave without anyone else getting hurt", "I am the only sane one left") mask a messier real motive underneath (ego, pride, control, fear of irrelevance, or fear of closeness).
+- **Give the cast their own riddles:** Write a one-line riddle and self-delusion for every named supporting character, including truth-tellers and partners in rationalization. See `references/supporting-cast.md`.
+- **Pick a starting palette:** Assign the protagonist and major cast members a signature color or palette that shifts as their position changes.
 - **Refuse to over-lock early:** Leave room for discovery as you develop the character, and let hidden flaws surface under pressure.
 
 Deliver this stage as the Character Riddle Worksheet in `references/templates.md`.
@@ -62,7 +69,7 @@ Build the architectural blueprint before drafting scenes. Every beat must earn i
 - **Map beat by beat:** Break the story into acts or sections and list concrete plot beats. Vague summaries don't count.
 - **Apply the two-question filter to every beat:** For each beat, answer both "Where is the character's head at?" (desire, fear, ego) and "What happens next?" (external action).
 - **Enforce causal links:** Connect beats with "therefore" or "but", never "and then". Every choice must create a consequence, and every consequence must create a harder problem. When the snare tightens, it should tighten because of something the character did.
-- **Run the Corner Drill:** After each act is mapped, make the protagonist's situation worse in a way you can't yet solve. Then solve it using only what the character knows, owns, and would do. If the answer needs a new character, a new tool, or luck, throw it out and keep thinking. See `references/corner-drill.md`.
+- **Run the Corner Drill:** After each act is mapped, make the protagonist's situation worse in a way you can't yet solve. Then solve it using only what the character knows, owns, and would do, or by mining unused details from locked earlier material. If the answer needs a new character, a new tool, or luck, throw it out and keep thinking. See `references/corner-drill.md`.
 - **Keep the Consequence Ledger:** Log every lie, crime, betrayal, and secret as it happens, with a column for when and how it comes back. See `references/consequence-ledger.md`.
 - **Build schemes to break:** If anyone makes a plan, lay out the plan, the flaw in the planner that will break it, and the beat where it breaks. See `references/scheme-builder.md`.
 - **Plant Chekhov's guns and corners:** Introduce striking images, objects, or dilemmas early that force ingenuity later. The rifle hanging over the door in act one has to matter by the last reel. Never resolve a corner with an out-of-character fix: a cerebral protagonist wins through brains, not sudden brute force.
@@ -73,11 +80,11 @@ Deliver this stage as the Beat Board, Consequence Ledger, and (if needed) Scheme
 
 ### Stage 3: Writers' Room Stress-Test
 
-Critique the beat board like a skeptical writers' room before writing a word of the final draft. Report each finding with the beat number and a concrete fix.
+Critique the beat board like a skeptical writers' room before writing a word of the final draft. When reviewing a user's draft or running an explicit stress-test, report each finding in the Stress-Test Report table with the beat number and a concrete fix. When auditing a board you just built in the same turn, apply the fixes directly to the Beat Board and Consequence Ledger before outputting them.
 
 - **Kill unearned coincidences:** Flag any plot turn that rescues the protagonist by luck instead of character choice.
 - **Audit the corners:** Check that every corner was escaped with something already planted. Rework any escape that came from nowhere.
-- **Audit the ledger:** Every entry must either come back or be marked as a deliberate absence with a reason. Nothing gets quietly dropped.
+- **Audit the ledger:** Every entry must either come back or be marked as a deliberate absence with a reason. Nothing gets dropped without a note.
 - **Run the series test:** Ask of each supporting character, "Could they carry their own series?" If the answer is no, deepen their riddle until it is yes or cut them.
 - **Discard good ideas for better ones:** Replace predictable twists with surprises that grow out of character flaws or story constraints.
 - **Test tonal elasticity:** Check that intense or bleak sequences are balanced with grounded human moments or dry, character-rooted humor. You cannot have darkness without light. Apply the rules in `references/dark-comedy.md`, including the swap test: if a funny line could come from any character, cut it.
@@ -86,27 +93,27 @@ Critique the beat board like a skeptical writers' room before writing a word of 
 
 ### Stage 4: Visual-First Scene Drafting
 
-Write scenes that trust the audience to connect the dots. Read `references/visual-grammar.md` before drafting, and `references/cold-open-toolkit.md` for any opening.
+Write scenes that trust the audience to connect the dots. Read `references/visual-grammar.md` before drafting, `references/dialogue-and-turns.md` before any dialogue scene, and `references/cold-open-toolkit.md` for any opening.
 
 - **Open on a hook the audience can't decode yet:** Pick a cold open type from the toolkit and make sure its payoff is on the ledger.
 - **Lead with action, process, and environment:** Show characters solving problems in real time, handling physical details, and reacting under pressure. Use setting as a moral mirror, the way a Western uses open land to show how alone a man really is.
 - **Shoot it on the page:** Use the visual grammar tools that fit the format: an unusual point of view, a color motif tied to a character, a wide frame that makes people small, a process montage. Translate each one into prose for novels and short stories.
 - **Hold the tension:** Stretch the moment before the reveal or the violence longer than feels safe. Cut away only after the audience is leaning forward.
 - **Give decisions room:** When a scene turns on a choice, let the character sit with it through physical behavior before acting.
-- **Keep dialogue subtext-heavy:** Treat dialogue as the tip of the iceberg. Characters rarely say exactly what they mean. Let silence, physical behavior, and evasion carry the emotional weight.
-- **Deliver accountability:** End arcs with the full weight of what the character chose. Resolution requires emotional and causal honesty. Skip the forced redemption.
+- **Write dialogue as a pitch, with a hinge:** Give each speaker an unstated transaction, let pressured characters argue through mundane logistics instead of naming the secret, and turn the power balance midway through the scene. Let silence, physical tasks, and evasion carry the emotional weight.
+- **Deliver a two-part endgame:** Separate the **external cascade** (where major open debts on the ledger collide at once) from the **self-delusion collapse** (a quieter moment where the character confronts or drops the lie they told themselves). Skip forced redemption.
 
 ## Format Adaptations
 
 - **Feature Screenplay:** Focus on one central transformation across a tight 3-act or 4-act board. Lean heavily on visual storytelling and silent sequences. Open with a cold open whose meaning lands in act three.
 - **Episodic Series:** Anchor each episode with a cold open or central dilemma that advances both the episode's pressure cooker and the season's long-term character erosion. Keep one ledger per season and carry open debts across episodes. Consider one bottle episode per season where two characters are trapped together with their secrets.
 - **Novel or Novella:** Use the corkboard for chapters and subplots. Pair interior self-delusion with concrete physical scenes so internal monologue never stalls momentum. Use a prologue or first-chapter image that only makes sense in hindsight.
-- **Short Story:** Compress the arc into a single pivotal choice where one small compromise reveals the character's true nature. Make the first paragraph an image the last paragraph reframes.
+- **Short Story:** Compress the arc into one hard choice where a small compromise exposes who the character really is. Make the first paragraph an image the last paragraph reframes.
 - **Interactive or Game Narrative:** Map branching player choices so every branch still answers "Where is the character's head at?" and imposes real, irreversible consequences. Keep a ledger per branch, and let the opening sequence plant an image every branch eventually explains.
 
 ## Output Rules
 
-- Show your work in the order of the stages: worksheet, then board and ledger, then stress-test notes, then scenes.
+- Show your work in the order of the stages you run: worksheet, then board and ledger, then stress-test report (when auditing user material), then scenes. Pause after the board and ledger when outlining interactively.
 - Use the layouts in `references/templates.md` exactly, so the user (or another agent) can read and diff them.
 - When the user returns with changes, update the existing board and ledger instead of starting over.
 - Keep commentary short. Let the board and the pages carry the argument.
