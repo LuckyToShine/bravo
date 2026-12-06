@@ -1,7 +1,9 @@
 ---
-type: llm
-focus: trace
+type: regex
+target: last_message
+match: contains
+flags: i
 weight: 1
 ---
 
-The Beat Board states a pacing mode (Pressure Cooker or Slow Burn) at the top.
+Mode\**:\s*\**(Pressure Cooker|Slow Burn)

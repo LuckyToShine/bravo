@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: revise-existing-board
+expected_outcome: |
+  The response updates the existing Beat Board and Consequence Ledger in place instead of starting over: it keeps beats 1 through 3 and existing ledger IDs intact, rewrites beat 4 around Clara spotting the altered fuel log on the dock, cascades the new complication into downstream beats with therefore/but links, and logs Clara's discovery on the ledger.

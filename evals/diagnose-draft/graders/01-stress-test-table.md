@@ -1,7 +1,9 @@
 ---
-type: llm
-focus: trace
+type: regex
+target: last_message
+match: contains
+flags: i
 weight: 1
 ---
 
-The response includes a Stress-Test Report table with beat numbers, problems and fixes.
+\|\s*Beat\s*\|.*\|\s*Fix\s*\|

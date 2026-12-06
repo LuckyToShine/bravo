@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: locked-room-corner
+expected_outcome: |
+  The response runs a full Corner Drill: it inventories only what Vera already has and knows, lists at least five candidate escapes, filters out any option using luck or unplanted help, picks the escape with the steepest personal cost, and logs that cost for the Consequence Ledger.
