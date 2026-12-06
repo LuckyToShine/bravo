@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="logo.webp" alt="bravo logo" width="140">
+</p>
+
 # bravo
 
 A storytelling skill for Claude and other AI agents that breaks and writes prestige stories using Vince Gilligan's character-first, corkboard-breaking methods: character riddles, therefore/but beat boards, writing into corners, a ledger of consequences, cold opens and visual-first drafting.
@@ -34,18 +38,20 @@ It works for feature screenplays, episodic series, novels, short stories and gam
 ```
 bravo/
 ├── SKILL.md                     workflow, persona and reference map
+├── logo.webp                    project mark
 ├── references/
 │   ├── templates.md             worksheet, cast table, beat board, ledger, scheme card, stress-test report
-│   ├── corner-drill.md          writing into corners and escaping in character
+│   ├── corner-drill.md          writing into corners, escaping in character, mining old details
 │   ├── consequence-ledger.md    tracking every lie and crime until it comes back
 │   ├── scheme-builder.md        plans that fail because of the planner's flaw
-│   ├── supporting-cast.md       riddles for side characters and the series test
+│   ├── supporting-cast.md       cast riddles, moral foils, complicity and the series test
 │   ├── slow-burn-pacing.md      Pressure Cooker and Slow Burn modes
 │   ├── dark-comedy.md           character-rooted humor rules and the swap test
+│   ├── dialogue-and-turns.md    pitches, mundane deflection, silence and scene power shifts
 │   ├── cold-open-toolkit.md     teaser types and payoffs, per format
 │   ├── visual-grammar.md        POV shots, color, wide frames, process montages
 │   └── examples.md              an original worked example, weak and strong
-└── evals/                       four test cases with graders
+└── evals/                       seven test cases with graders
 ```
 
 SKILL.md stays short and loads every time. An agent opens a reference only when the reference map says it applies, which keeps token use low.
@@ -55,7 +61,7 @@ SKILL.md stays short and loads every time. An agent opens a reference only when 
 The `evals/` folder uses the case layout read by `claude plugin eval`. With Claude Code installed, run from this folder:
 
 ```
-claude plugin eval . --allow-tools Write
+claude plugin eval .
 ```
 
 It runs each case with and without the skill so you can compare. These are real, billed model runs.
