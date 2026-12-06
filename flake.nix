@@ -20,7 +20,7 @@
         pkgs:
         pkgs.stdenvNoCC.mkDerivation {
           pname = "bravo";
-          version = "0.1.0";
+          version = "0.2.0";
           src = self;
 
           dontBuild = true;
@@ -29,7 +29,7 @@
           installPhase = ''
             runHook preInstall
             mkdir -p $out
-            cp SKILL.md LICENSE README.md $out/
+            cp SKILL.md LICENSE README.md logo.webp $out/
             cp -r references $out/
             runHook postInstall
           '';
