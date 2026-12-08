@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: outline-stops-at-board
+expected_outcome: |
+  The user asks only for an outline. The response delivers a Character Riddle Worksheet, a Beat Board and a Consequence Ledger, then stops so the user can adjust them. It writes no scene prose.

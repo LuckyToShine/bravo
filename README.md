@@ -57,7 +57,7 @@ bravo/
 │   ├── video-scripts.md         A/V layout, length targets, hosts and brands as characters, story-driven CTAs
 │   ├── examples.md              an original worked example, weak and strong
 │   └── espanol.md               Spanish template terms, AI tells, dialogue punctuation and register
-└── evals/                       ten test cases with graders
+└── evals/                       fifteen test cases with graders
 ```
 
 SKILL.md stays short and loads every time. An agent opens a reference only when the reference map says it applies, which keeps token use low.

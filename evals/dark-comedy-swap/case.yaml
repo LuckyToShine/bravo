@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: dark-comedy-swap
+expected_outcome: |
+  The response writes a darkly funny scene where every joke comes from who is speaking, so no funny line would work in another character's mouth.
