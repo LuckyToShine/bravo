@@ -25,10 +25,10 @@ Use it for character studies, moral slides, workplace or family stories, and arc
 
 Label each beat with the size of the compromise:
 
-- **C0:** baseline routine before any rule bends (optional setup beats).
-- **C1:** a small bend of the rules that hurts no one yet.
-- **C2:** a choice that hurts someone or would if discovered.
-- **C3:** a line the character once said they would never cross.
+- C0: baseline routine before any rule bends (optional setup beats).
+- C1: a small bend of the rules that hurts no one yet.
+- C2: a choice that hurts someone or would if discovered.
+- C3: a line the character once said they would never cross.
 
 The arc should move from C1 to C3 in steps the audience accepts one at a time. If a beat jumps two levels, add a beat in between.
 
@@ -38,6 +38,6 @@ A series can run one storyline at Slow Burn and another at Pressure Cooker, then
 
 ## Gotchas
 
-- Slow is not empty. Every long scene still needs a "where is their head at" answer and a small change by the end.
+- Every long scene, however slow, still needs a "where is their head at" answer and a small change by the end.
 - Don't rush the decision. Cutting from temptation straight to action skips the part the audience came for.
 - In Pressure Cooker mode, don't let escalation replace character. Bigger explosions don't count as escalation unless the choices get harder too.
