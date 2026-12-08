@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## v0.3.0 (2026-12-08)
+
 - Add `scripts/package.sh`, which builds `dist/bravo.skill` for upload to the Claude apps, and correct the install steps in the README.
 - Add `scripts/lint.sh` and a CI workflow that runs it and `nix flake check` on pushes and pull requests. The lint also rejects SKILL.md frontmatter that would not parse as YAML.
 - Add Spanish support: `references/espanol.md` and an output rule to reply in the user's language.

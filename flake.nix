@@ -20,7 +20,7 @@
         pkgs:
         pkgs.stdenvNoCC.mkDerivation {
           pname = "bravo";
-          version = "0.2.0";
+          version = "0.3.0";
           src = self;
 
           dontBuild = true;
