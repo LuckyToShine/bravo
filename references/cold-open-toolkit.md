@@ -4,12 +4,12 @@ Gilligan's teasers are a signature: an image that makes no sense yet, paid off e
 
 ## Cold Open Types
 
-1. **Flash-forward:** show a moment from later in the story, stripped of context. The audience knows where things end up but not how. Works best when the moment looks impossible given where the character starts.
-2. **Image out of context:** an object, a place, or an aftermath with no explanation (a damaged item, an empty room, a vehicle in the wrong place). Pay it off when its meaning changes how the audience sees the story.
-3. **Stranger's point of view:** open on a minor or new character whose life is about to collide with the main plot. The audience meets the world from the outside.
-4. **Silent process:** a sequence of someone doing a task step by step with no dialogue, often to music. It shows competence, routine, and character before a word is spoken.
-5. **The past rhymes:** a scene from before the story that mirrors the present, often showing who the character used to be.
-6. **In medias res:** start in the middle of a crisis, then cut back. Use it sparingly, because it's the most common and the least distinctive.
+1. Flash-forward: show a moment from later in the story, stripped of context. The audience knows where things end up but not how. Works best when the moment looks impossible given where the character starts.
+2. Image out of context: an object, a place, or an aftermath with no explanation (a damaged item, an empty room, a vehicle in the wrong place). Pay it off when its meaning changes how the audience sees the story.
+3. Stranger's point of view: open on a minor or new character whose life is about to collide with the main plot. The audience meets the world from the outside.
+4. Silent process: a sequence of someone doing a task step by step with no dialogue, often to music. It shows competence, routine, and character before a word is spoken.
+5. The past rhymes: a scene from before the story that mirrors the present, often showing who the character used to be.
+6. In medias res: start in the middle of a crisis, then cut back. Use it sparingly, because it's the most common and the least distinctive.
 
 ## Rules
 
@@ -21,10 +21,10 @@ Gilligan's teasers are a signature: an image that makes no sense yet, paid off e
 
 ## Adapting to Each Format
 
-- **Screenplay or series:** a teaser of one to four pages before the title. In a series, one season-long image can return across several cold opens, each adding a piece.
-- **Novel:** a prologue or the first page of chapter one. Make it an image the final chapters reframe.
-- **Short story:** the first paragraph. The last paragraph should make the reader see it differently.
-- **Game:** the intro sequence or loading screen. Plant an image every branch eventually explains, even if each branch explains it differently.
+- Screenplay or series: a teaser of one to four pages before the title. In a series, one season-long image can return across several cold opens, each adding a piece.
+- Novel: a prologue or the first page of chapter one. Make it an image the final chapters reframe.
+- Short story: the first paragraph. The last paragraph should make the reader see it differently.
+- Game: the intro sequence or loading screen. Plant an image every branch eventually explains, even if each branch explains it differently.
 
 ## Quick Checklist
 
