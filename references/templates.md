@@ -65,6 +65,22 @@ Improvisation:[what happens next, run the Corner Drill]
 Ledger:       [entry IDs]
 ```
 
+## A/V Script (Stage 4, video formats)
+
+State the length and VO budget first: `Length: 60 s | VO budget: 135 words`.
+
+```
+| Time | VISUAL | AUDIO / VO | Beat |
+|---|---|---|---|
+| 0:00-0:03 | [hook image] TEXT: [on-screen text] | [VO, SFX or silence] | 1 |
+| 0:03-0:12 | ... | ... | 2 |
+```
+
+- `Time` is the start and end of each shot or segment. The last row ends at the stated length.
+- `TEXT:` inside VISUAL marks on-screen text. It never repeats the VO line beside it.
+- `Beat` points to the Beat Board row the shot serves.
+- After the table, give the VO word count: `VO words: 128 / 135`.
+
 ## Stress-Test Report (Stage 3)
 
 ```

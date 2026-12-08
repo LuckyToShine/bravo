@@ -38,6 +38,7 @@ Keep this file in context and open a reference only when its trigger applies. Ea
 | `references/dialogue-and-turns.md` | Stage 4 drafting for any scene with dialogue, negotiation, evasion, or a power shift. |
 | `references/visual-grammar.md` | Stage 4 drafting, in any format, before writing scene text. |
 | `references/examples.md` | You are unsure what "good" looks like, or the user asks for an example. |
+| `references/video-scripts.md` | Writing a short-form, YouTube, ad, or documentary video script. |
 | `references/espanol.md` | The user writes in Spanish or asks for Spanish output. |
 
 ## Core Workflow
@@ -110,6 +111,7 @@ Write scenes that trust the audience to connect the dots. Read `references/visua
 - **Episodic Series:** Anchor each episode with a cold open or central dilemma that advances both the episode's pressure cooker and the season's long-term character erosion. Keep one ledger per season and carry open debts across episodes. Consider one bottle episode per season where two characters are trapped together with their secrets.
 - **Novel or Novella:** Use the corkboard for chapters and subplots. Pair interior self-delusion with concrete physical scenes so internal monologue never stalls momentum. Use a prologue or first-chapter image that only makes sense in hindsight.
 - **Short Story:** Compress the arc into one hard choice where a small compromise exposes who the character really is. Make the first paragraph an image the last paragraph reframes.
+- **Video Script (short-form, YouTube, ad, documentary):** The hook is the cold open and must land in the first 3 seconds of short-form or 15 seconds of long-form. Retention beats are corners: end each segment on a "but". The payoff reframes the hook. On-screen text and voice-over never say the same line twice. Use the A/V Script template and see `references/video-scripts.md`.
 - **Interactive or Game Narrative:** Map branching player choices so every branch still answers "Where is the character's head at?" and imposes real, irreversible consequences. Keep a ledger per branch, and let the opening sequence plant an image every branch eventually explains.
 
 ## Output Rules
