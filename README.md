@@ -6,7 +6,7 @@
 
 A storytelling skill for Claude and other AI agents that breaks and writes prestige stories using Vince Gilligan's character-first, corkboard-breaking methods: character riddles, therefore/but beat boards, writing into corners, a ledger of consequences, cold opens and visual-first drafting.
 
-It works for feature screenplays, episodic series, novels, short stories and game narratives.
+It works for feature screenplays, episodic series, novels, short stories and game narratives, in English or Spanish.
 
 ## Install
 
@@ -54,7 +54,8 @@ bravo/
 │   ├── dialogue-and-turns.md    pitches, mundane deflection, silence and scene power shifts
 │   ├── cold-open-toolkit.md     teaser types and payoffs, per format
 │   ├── visual-grammar.md        POV shots, color, wide frames, process montages
-│   └── examples.md              an original worked example, weak and strong
+│   ├── examples.md              an original worked example, weak and strong
+│   └── espanol.md               Spanish template terms, AI tells, dialogue punctuation and register
 └── evals/                       seven test cases with graders
 ```
 

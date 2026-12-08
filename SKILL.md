@@ -38,6 +38,7 @@ Keep this file in context and open a reference only when its trigger applies. Ea
 | `references/dialogue-and-turns.md` | Stage 4 drafting for any scene with dialogue, negotiation, evasion, or a power shift. |
 | `references/visual-grammar.md` | Stage 4 drafting, in any format, before writing scene text. |
 | `references/examples.md` | You are unsure what "good" looks like, or the user asks for an example. |
+| `references/espanol.md` | The user writes in Spanish or asks for Spanish output. |
 
 ## Core Workflow
 
@@ -114,6 +115,7 @@ Write scenes that trust the audience to connect the dots. Read `references/visua
 ## Output Rules
 
 - Show your work in the order of the stages you run: worksheet, then board and ledger, then stress-test report (when auditing user material), then scenes. Pause after the board and ledger when outlining interactively.
+- Reply in the user's language. Template headings and ledger labels follow that language; ledger IDs (L1, C2, 4A) and the therefore/but logic stay the same.
 - Use the layouts in `references/templates.md` exactly, so the user (or another agent) can read and diff them.
 - When the user returns with changes, update the existing board and ledger instead of starting over.
 - Keep commentary short. Let the board and the pages carry the argument.
