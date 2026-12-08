@@ -53,11 +53,11 @@ Why it works: every link is "therefore" or "but", each beat answers "head at", t
 
 ## Corner Drill (beat 4)
 
-- **Corner:** Ray requests the audio, which would show the deleted word.
-- **Inventory:** she knows the archive system, has a memorized supervisor password (planted in beat 2), is trusted, is a careful liar, and her flaw is pride in her own competence.
-- **Escapes listed:** erase the audio entirely; claim a system failure; back-date the log so the audio "was never recorded"; confess; persuade Ray the request is pointless.
-- **Filtered out:** confess (contradicts her riddle at this point); erase entirely (her pride wants it to look like someone else's mistake).
-- **Chosen:** back-date the log. Cost: she crosses from editing to forgery, logged as L4.
+- Corner: Ray requests the audio, which would show the deleted word.
+- Inventory: she knows the archive system, has a memorized supervisor password (planted in beat 2), is trusted, is a careful liar, and her flaw is pride in her own competence.
+- Escapes listed: erase the audio entirely; claim a system failure; back-date the log so the audio "was never recorded"; confess; persuade Ray the request is pointless.
+- Filtered out: confess (contradicts her riddle at this point); erase entirely (her pride wants it to look like someone else's mistake).
+- Chosen: back-date the log. Cost: she crosses from editing to forgery, logged as L4.
 
 ## Consequence Ledger (excerpt)
 
@@ -71,8 +71,8 @@ Why it works: every link is "therefore" or "but", each beat answers "head at", t
 
 ## Swap Test (dark comedy)
 
-- **Fails:** "Well, that escalated quickly." (any character could say it, and it winks at the audience)
-- **Passes:** Dolores, after forging the log, corrects the spelling on the supervisor's sticky note before putting it back. (only she would do it, and it's her pride showing)
+- Fails: "Well, that escalated quickly." (any character could say it, and it winks at the audience)
+- Passes: Dolores, after forging the log, corrects the spelling on the supervisor's sticky note before putting it back. (only she would do it, and it's her pride showing)
 
 ## Cold Open (short story version)
 
