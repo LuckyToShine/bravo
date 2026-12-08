@@ -10,8 +10,12 @@ It works for feature screenplays, episodic series, novels, short stories and gam
 
 ## Install
 
-- **Claude apps:** upload `bravo.skill` as a skill, if your organization allows it.
-- **Claude Code:** copy the `bravo/` folder into `~/.claude/skills/` (or a project's `.claude/skills/`).
+- **Claude apps:** build the skill file with `sh scripts/package.sh`, then upload `dist/bravo.skill` as a skill, if your organization allows it.
+- **Claude Code:** clone this repository straight into the skills folder:
+  ```sh
+  git clone https://github.com/LuckyToShine/bravo ~/.claude/skills/bravo
+  ```
+  For one project, clone it into that project's `.claude/skills/bravo` instead. An existing clone such as `~/bravo` also works if you copy or symlink it to `~/.claude/skills/bravo`.
 - **npx (`skills` CLI):**
   ```sh
   npx skills add LuckyToShine/bravo
