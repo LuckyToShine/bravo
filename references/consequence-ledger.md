@@ -1,6 +1,6 @@
 # Consequence Ledger
 
-Gilligan has talked about wanting his stories to take place in a moral universe, one where what people do catches up with them. The ledger is how you build that universe on purpose instead of hoping it shows up.
+Gilligan has talked about wanting his stories to take place in a moral universe, one where what people do catches up with them. The ledger is how you build that universe on purpose.
 
 ## What Goes on the Ledger
 
@@ -18,24 +18,24 @@ Log an entry the moment any of these happens on the board:
 
 Use the layout in `templates.md`. Each entry records:
 
-- **ID:** L1, L2, and so on, so beats can reference them.
-- **Beat:** where it was created.
-- **Debt:** what was done, in one line.
-- **Who knows:** the characters who know, suspect, or could find out.
-- **Comes back:** the beat where it returns, and how.
-- **Status:** open, paid, or deliberate absence.
+- ID: L1, L2, and so on, so beats can reference them.
+- Beat: where it was created.
+- Debt: what was done, in one line.
+- Who knows: the characters who know, suspect, or could find out.
+- Comes back: the beat where it returns, and how.
+- Status: open, paid, or deliberate absence.
 
 ## How Debts Come Back
 
 A debt can return as:
 
-- **Discovery:** someone finds out.
-- **Compounding:** covering it up requires a bigger lie or crime, which becomes a new entry.
-- **Erosion:** it changes the character, so they're capable of worse next time.
-- **Collateral:** someone innocent pays for it.
-- **Echo:** the same situation happens again with the roles reversed.
+- Discovery: someone finds out.
+- Compounding: covering it up requires a bigger lie or crime, which becomes a new entry.
+- Erosion: it changes the character, so they're capable of worse next time.
+- Collateral: someone innocent pays for it.
+- Echo: the same situation happens again with the roles reversed.
 
-Compounding is the most useful. It turns one bad choice into a chain, and the chain is the story.
+Compounding is the most useful return, because it turns one bad choice into a chain of them, and that chain is the story.
 
 ## Rules
 
