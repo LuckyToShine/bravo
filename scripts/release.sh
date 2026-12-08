@@ -43,3 +43,5 @@ cp "$tmp/CHANGELOG.md" CHANGELOG.md
 git commit -qam "chore: bump version to $ver"
 git tag -a "v$ver" -m "bravo $ver"
 echo "Committed and tagged v$ver. Not pushed: run 'git push --follow-tags' when ready."
+# The README links releases/latest/download/bravo.skill, so every release needs the file.
+echo "Then: gh release create v$ver --notes-file <notes> && sh scripts/package.sh && gh release upload v$ver dist/bravo.skill"
