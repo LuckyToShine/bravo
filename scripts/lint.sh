@@ -13,7 +13,15 @@ trap 'rm -rf "$tmp"' EXIT
 # 1. Frontmatter
 awk 'NR==1 && $0!="---" {exit} NR>1 && $0=="---" {exit} NR>1 {print}' SKILL.md >"$tmp/fm"
 grep -q '^name: *[^ ]' "$tmp/fm" || fail "SKILL.md frontmatter has no name"
-desc=$(sed -n 's/^description: *//p' "$tmp/fm")
+# shortcut: catches the common YAML breaks (unquoted ": " or " #", unclosed quote), not full YAML; use a real parser if the frontmatter grows nested keys.
+awk '/^[A-Za-z_-]+: / {
+	k = $0; sub(/:.*/, "", k); v = $0; sub(/^[A-Za-z_-]+: */, "", v)
+	q = substr(v, 1, 1)
+	if (q == "\"" || q == "'\''") { if (length(v) < 2 || substr(v, length(v), 1) != q) print k " has an unclosed quote" }
+	else if (v ~ /: / || v ~ / #/) print k " needs quotes (contains \": \" or \" #\")"
+}' "$tmp/fm" >"$tmp/yaml"
+while IFS= read -r msg; do fail "SKILL.md frontmatter is not valid YAML, $msg"; done <"$tmp/yaml"
+desc=$(sed -n 's/^description: *//p' "$tmp/fm" | sed 's/^"\(.*\)"$/\1/')
 if [ -z "$desc" ]; then
 	fail "SKILL.md frontmatter has no description"
 else
