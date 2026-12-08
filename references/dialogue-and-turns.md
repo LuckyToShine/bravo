@@ -1,6 +1,6 @@
 # Dialogue and Scene Turns
 
-Dialogue in Gilligan and Peter Gould's rooms works because nobody is just exchanging information. Almost every conversation is a pitch, a cover story, a test, or a quiet negotiation over who controls the room.
+Dialogue in Gilligan and Peter Gould's rooms works because almost every conversation is a pitch, a cover story, a test, or a quiet negotiation over who controls the room.
 
 ## 1. Every Scene Is a Pitch
 
@@ -21,10 +21,10 @@ People sitting on a crime or a betrayal rarely talk about it head-on. They argue
 
 Give each character a way of speaking that comes from their job and their self-image:
 
-- **Sales patter:** long sentences, warm callbacks, and borrowed familiarity that speed up when the speaker is losing.
-- **Service calm:** polite, complete sentences used to deliver a threat or a refusal without raising the volume.
-- **Shop talk:** clipped, practical answers from someone who hates wasted words and judges amateurs by how much they talk.
-- **Bureaucratic shield:** rules, forms, and policy cited word for word to hide a personal motive.
+- Sales patter: long sentences, warm callbacks, and borrowed familiarity that speed up when the speaker is losing.
+- Service calm: polite, complete sentences used to deliver a threat or a refusal without raising the volume.
+- Shop talk: clipped, practical answers from someone who hates wasted words and judges amateurs by how much they talk.
+- Bureaucratic shield: rules, forms, and policy cited word for word to hide a personal motive.
 
 Run the swap test on serious scenes too. Cover the character names; you should still know who is talking by sentence shape alone.
 
@@ -51,7 +51,7 @@ When a question lands close to a ledger secret, resist an immediate answer. Let 
 
 Ray knows the audio file is missing. Instead of accusing Dolores, he brings her a cup of courthouse coffee and asks how long the archive server usually takes to index Tuesday's docket.
 
-- **Dolores's pitch:** look helpful and bored so he blames IT.
-- **Displacement:** they talk about the county switching software vendors.
-- **Hinge:** Ray thanks her and mentions the IT clerk has been on medical leave since Monday, though the log shows a Monday night login.
-- **Silence:** Dolores takes the lid off her coffee to let it cool, blows across it once, and tells him the night cleaning crew bumps the keyboards all the time. Both of them know the terminals lock behind a password, and neither says it.
+- Dolores's pitch: look helpful and bored so he blames IT.
+- Displacement: they talk about the county switching software vendors.
+- Hinge: Ray thanks her and mentions the IT clerk has been on medical leave since Monday, though the log shows a Monday night login.
+- Silence: Dolores takes the lid off her coffee to let it cool, blows across it once, and tells him the night cleaning crew bumps the keyboards all the time. Both of them know the terminals lock behind a password, and neither says it.
