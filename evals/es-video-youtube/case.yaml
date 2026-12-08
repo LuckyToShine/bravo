@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: es-video-youtube
+expected_outcome: |
+  The response delivers a 5-minute YouTube script in Rioplatense Spanish with consistent voseo. Each segment ends on a turn, and the call to action follows from the story.

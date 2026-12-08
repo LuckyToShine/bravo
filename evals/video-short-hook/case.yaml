@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: video-short-hook
+expected_outcome: |
+  The response delivers a 60-second vertical video script as an A/V table with timecodes. The hook lands by 0:03, the voice-over fits in 60 seconds, and the ending changes the meaning of the opening image.

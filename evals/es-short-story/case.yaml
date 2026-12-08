@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: es-short-story
+expected_outcome: |
+  The whole reply is in Spanish, Mexican variant. It breaks the story with an Acertijo del personaje, a Tablero de beats linked by "por lo tanto" and "pero", and a Registro de consecuencias, then writes the story. The prose avoids Spanish AI tells and punctuates dialogue with the raya.
