@@ -57,7 +57,8 @@ bravo/
 │   ├── video-scripts.md         A/V layout, length targets, hosts and brands as characters, story-driven CTAs
 │   ├── examples.md              an original worked example, weak and strong
 │   └── espanol.md               Spanish template terms, AI tells, dialogue punctuation and register
-└── evals/                       fifteen test cases with graders
+├── evals/                       22 test cases with graders
+└── trigger-queries.json         20 prompts for checking when the skill loads
 ```
 
 SKILL.md stays short and loads every time. An agent opens a reference only when the reference map says it applies, which keeps token use low.
@@ -71,6 +72,10 @@ claude plugin eval .
 ```
 
 It runs each case with and without the skill so you can compare. These are real, billed model runs.
+
+Most cases start with `/bravo`. Three of them (`novel-midpoint-sag`, `spanish-contrived-ending`, `series-season-ledger`) check work the others don't: loading from a plain request in English or Spanish, and a season-long ledger. The four `no-trigger-` cases pass when bravo stays out of the way, such as for a book summary, a proofreading pass, marketing copy or a question about the shows, so the run without the skill passes them too. They catch a description change that makes bravo load where it shouldn't.
+
+`trigger-queries.json` holds 20 prompts, half that should load bravo and half near-misses that shouldn't, in the format skill-creator uses to tune a description. Run it after any change to the `description` line in SKILL.md.
 
 ## Note
 

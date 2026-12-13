@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: series-season-ledger
+expected_outcome: |
+  The response delivers a season-level arc plus an episode-by-episode board where each episode is
+  anchored by a cold open or central dilemma that moves both the episode's pressure and Ruth's season-
+  long erosion. It keeps one Consequence Ledger for the whole season, carries open debts across
+  episodes, and gives the named supporting characters their own riddles.

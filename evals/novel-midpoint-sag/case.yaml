@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: novel-midpoint-sag
+expected_outcome: |
+  The response loads the bravo skill without being invoked by name, recognizes that the user is at
+  Stage 2 with a draft in progress, gives Nora a Character Riddle Worksheet with a real motive under
+  her stated one, and delivers a chapter-level Beat Board (chapters 5 or 10 through 24) with
+  therefore/but links, a pacing mode, a Consequence Ledger for the altered wills, and interior self-
+  delusion paired with physical scenes. No story prose.

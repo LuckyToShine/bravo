@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Add seven eval cases: loading from a plain English or Spanish request with no `/bravo`, a season-long ledger for a limited series, and four near-miss cases where the skill should not load (book summary, copyedit, brand copy, trivia about the shows). The suite now has 22 cases.
+- Add `trigger-queries.json`, 20 prompts for tuning the skill description with skill-creator.
+
 ## v0.3.0 (2026-12-08)
 
 - Add `scripts/package.sh`, which builds `dist/bravo.skill` for upload to the Claude apps, and correct the install steps in the README.

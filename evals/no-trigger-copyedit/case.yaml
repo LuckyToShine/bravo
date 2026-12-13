@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: no-trigger-copyedit
+expected_outcome: |
+  The response returns the paragraph with only spelling and comma-splice fixes (stopped, there, and
+  the two comma splices) and no structural notes. bravo does not load.

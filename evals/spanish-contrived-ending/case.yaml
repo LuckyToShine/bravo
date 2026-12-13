@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: spanish-contrived-ending
+expected_outcome: |
+  The response loads bravo from a Spanish prompt with no mention of the skill, answers in Spanish, and
+  diagnoses the draft: the new guard and the boss tripping are luck or coincidence, and Lucía's last
+  line preaches the theme. It gives concrete fixes rooted in Lucía's and the boss's choices and flaws,
+  in a Stress-Test Report (the table may keep English column names or translate them).

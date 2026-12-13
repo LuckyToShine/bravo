@@ -1,0 +1,22 @@
+[
+  {"query": "ok so i have this idea for a pilot: a hospice chaplain in tucson who realizes she can tell which patients are lying about their last confessions and starts using it to settle her own debts. can you help me figure out the arc for season 1 before i start writing?", "should_trigger": true},
+  {"query": "my short story ends with the detective's partner randomly showing up to save her and it feels so cheap. heres the summary: [...] how do i make the ending feel earned?", "should_trigger": true},
+  {"query": "Break this into a beat board for me: retired machinist in Flint starts 3D printing untraceable gun parts for his grandson's friends, convinced he's just helping kids learn a trade.", "should_trigger": true},
+  {"query": "I need a cold open for chapter one of my novel. The book is about a ferry captain on Lake Champlain who hides a drowning he caused. I want the first page to be an image that only makes sense at the end.", "should_trigger": true},
+  {"query": "can you stress-test my outline? i feel like act 2 is way too easy for the protagonist, everything just works out for him", "should_trigger": true},
+  {"query": "Estoy escribiendo la historia de mi videojuego de supervivencia: una guía de montaña tiene que decidir si deja atrás a un cliente herido. Quiero dos ramas y que cada decisión tenga consecuencias que no se puedan deshacer. ¿Me ayudas a estructurarla?", "should_trigger": true},
+  {"query": "@bravo give me a one-page scene where a mother finds out her teenage son has been selling her prescription pills, no dialogue that explains anything", "should_trigger": true},
+  {"query": "My antagonist feels cartoonish. She's a city councilwoman who sabotages a housing project. How do I give her real logic without making her sympathetic in a cheesy way?", "should_trigger": true},
+  {"query": "Mi guion se siente muy predicador, el protagonista da un discurso sobre la corrupción al final. Te paso las últimas 10 páginas, ¿qué cambio?", "should_trigger": true},
+  {"query": "planning a heist in my crime novel, three crew members rob a casino cage in reno. help me design the plan so it goes wrong in an interesting way", "should_trigger": true},
+  {"query": "What's the order to watch Breaking Bad, El Camino and Better Call Saul for someone who's never seen any of them?", "should_trigger": false},
+  {"query": "summarize chapter 4 of mice and men for my study guide, like 150 words", "should_trigger": false},
+  {"query": "Please proofread this chapter of my novel for grammar and punctuation only. Do not touch the plot or style. [chapter pasted]", "should_trigger": false},
+  {"query": "write a brand story for our kombucha company's instagram, something heartfelt about how my grandma's recipe started it all, 80 words", "should_trigger": false},
+  {"query": "Format this screenplay excerpt into proper Final Draft style: sluglines, action, character names centered. The text is below.", "should_trigger": false},
+  {"query": "who wrote the episode Ozymandias and what awards did it win?", "should_trigger": false},
+  {"query": "Necesito un resumen de la película Roma de Cuarón para una tarea, con los personajes principales y el contexto histórico.", "should_trigger": false},
+  {"query": "give me 20 fun bedtime story prompts for my 6 year old, like dragons and space and stuff", "should_trigger": false},
+  {"query": "Can you translate this short story from English to Spanish, keeping the tone? [story pasted]", "should_trigger": false},
+  {"query": "I'm writing a cover letter for a TV writers' room PA job. Can you make it sound more confident? Here's my draft.", "should_trigger": false}
+]
