@@ -1,0 +1,70 @@
+name: release
+
+# On each push to main, look at the commit subjects since the latest tag:
+# any feat adds 1.0.0 (X+1.0.0), otherwise any fix adds 0.1.0 (X.Y+1.0).
+# Anything else (docs, ci, chore, test...) makes no release.
+on:
+  push:
+    branches: [main]
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0 # needs every tag and the commits since the latest one
+
+      - name: Pick the next version
+        id: next
+        run: |
+          tag=$(git describe --tags --abbrev=0)
+          subjects=$(git log --format=%s "$tag..HEAD")
+          IFS=. read -r major minor patch <<EOF
+          ${tag#v}
+          EOF
+          if printf '%s\n' "$subjects" | grep -Eq '^feat(\([^)]*\))?!?:'; then
+            ver="$((major + 1)).0.0"
+          elif printf '%s\n' "$subjects" | grep -Eq '^fix(\([^)]*\))?!?:'; then
+            ver="$major.$((minor + 1)).0"
+          else
+            echo "No feat or fix since $tag: no release."
+            exit 0
+          fi
+          echo "$tag -> v$ver"
+          echo "version=$ver" >>"$GITHUB_OUTPUT"
+
+      - name: Lint
+        if: steps.next.outputs.version
+        run: sh scripts/lint.sh
+
+      - name: Bump, tag and push
+        if: steps.next.outputs.version
+        env:
+          VER: ${{ steps.next.outputs.version }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          sh scripts/release.sh "$VER"
+          git push origin HEAD:main "v$VER"
+
+      - name: Package and publish
+        if: steps.next.outputs.version
+        env:
+          VER: ${{ steps.next.outputs.version }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sh scripts/package.sh
+          # bravo.skill stays: the README links releases/latest/download/bravo.skill.
+          cp dist/bravo.skill "dist/bravo-$VER.skill"
+          # Notes come from the CHANGELOG.md section release.sh just wrote.
+          awk -v h="## v$VER " 'index($0, h) == 1 {on = 1; next} on && /^## / {exit} on' CHANGELOG.md >notes.md
+          if grep -q '[^[:space:]]' notes.md; then notes="--notes-file notes.md"; else notes="--generate-notes"; fi
+          gh release create "v$VER" --title "bravo $VER" $notes dist/bravo.skill "dist/bravo-$VER.skill"
