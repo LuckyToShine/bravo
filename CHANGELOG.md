@@ -2,8 +2,11 @@
 
 ## Unreleased
 
+- First stable release. The workflow in SKILL.md, the 13 references and the install paths are the same as in 0.3.0; this release adds tests and a direct download of `bravo.skill`.
 - Add seven eval cases: loading from a plain English or Spanish request with no `/bravo`, a season-long ledger for a limited series, and four near-miss cases where the skill should not load (book summary, copyedit, brand copy, trivia about the shows). The suite now has 22 cases.
 - Add `trigger-queries.json`, 20 prompts for tuning the skill description with skill-creator.
+- Link the Claude apps install step in the README to the `bravo.skill` download from the latest release, and have `scripts/release.sh` remind you to upload that file with every release.
+- Bump `actions/checkout` to v5 in CI.
 
 ## v0.3.0 (2026-12-08)
 
