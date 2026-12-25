@@ -54,6 +54,7 @@
           program = pkgs.lib.getExe (
             pkgs.writeShellApplication {
               name = "bravo-install";
+              runtimeInputs = [ pkgs.coreutils ]; # macOS cp has no --no-preserve
               text = ''
                 target="''${1:-$HOME/.claude/skills/bravo}"
                 mkdir -p "$target"
